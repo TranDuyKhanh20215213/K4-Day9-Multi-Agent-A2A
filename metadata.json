@@ -1,0 +1,9 @@
+{
+  "cohort": "K4",
+  "policy_version": "EC_POLICY_V2",
+  "model": "llama-3.1-8b-instant",
+  "parameter_size": "8B",
+  "framework": "LangGraph",
+  "runtime": "Groq API via Langchain",
+  "tools": ["Pandas DataLoader"]
+}
