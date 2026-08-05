@@ -7,7 +7,7 @@
       "repeat_customer"
     ],
     "case_status": "action_required",
-    "confidence": 0.94
+    "confidence": 1.0
   },
   "affected_entities": {
     "order_ids": [
