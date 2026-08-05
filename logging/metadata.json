@@ -1,0 +1,60 @@
+{
+  "project": "K4-Day9-Multi-Agent-A2A",
+  "plan": "PLAN A — Hybrid: LLM Agent Shell + Deterministic Tool Core",
+  "policy_version": "EC_POLICY_V2",
+  "model": {
+    "name": "qwen2.5:7b-instruct",
+    "parameter_size_b": 7.6,
+    "provider": "ollama",
+    "hosting": "local",
+    "temperature": 0.0,
+    "seed": 42,
+    "shared_by_agents": [
+      "coordinator",
+      "customer_agent",
+      "order_agent",
+      "payment_agent",
+      "delivery_agent",
+      "policy_agent",
+      "verifier_agent"
+    ]
+  },
+  "framework": "custom in-process A2A message bus (Python 3.11)",
+  "runtime": {
+    "python": "3.13.1",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "llm_enabled": true,
+    "wall_clock_seconds": 1733.77,
+    "cases_processed": 50,
+    "llm_calls": 350,
+    "llm_failures": 0
+  },
+  "results": {
+    "primary_issue_distribution": {
+      "late_delivery_seller": 10,
+      "late_delivery_logistics": 10,
+      "unsupported_late_claim": 8,
+      "canceled_order_paid": 8,
+      "valid_split_payment": 8,
+      "unavailable_order_paid": 6
+    },
+    "cases_with_verifier_violations": 0,
+    "cases_with_policy_drift": 38
+  },
+  "config": {
+    "category_language": "en",
+    "confidence_by_issue": {
+      "canceled_order_paid": 0.95,
+      "unavailable_order_paid": 0.95,
+      "late_delivery_seller": 0.92,
+      "late_delivery_logistics": 0.9,
+      "valid_split_payment": 0.88,
+      "unsupported_late_claim": 0.85
+    },
+    "reconcile_tolerance_brl": 0.1
+  },
+  "artifacts": {
+    "trace": "logging\\trace.jsonl",
+    "output_dir": "output"
+  }
+}

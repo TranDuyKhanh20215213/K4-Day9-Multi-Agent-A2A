@@ -1,0 +1,8 @@
+# Python 3.11+
+# Cài: pip install -r requirements.txt
+# Model chạy local qua Ollama (không phải pip package):
+#   ollama pull qwen2.5:7b-instruct
+#   ollama serve
+
+requests>=2.31.0
+pydantic>=2.6.0
