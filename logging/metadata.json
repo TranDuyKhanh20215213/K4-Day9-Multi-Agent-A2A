@@ -1,0 +1,24 @@
+{
+  "model": "llama-3.1-8b-instant",
+  "model_parameter_size": "8B",
+  "model_provider": "groq",
+  "model_usage": {
+    "provider": "groq",
+    "model": "llama-3.1-8b-instant",
+    "parameter_size": "8B",
+    "calls": 50,
+    "successful_calls": 50,
+    "failed_calls": 0,
+    "prompt_tokens": 36800,
+    "completion_tokens": 3026
+  },
+  "framework": "python_stdlib_multi_agent_pipeline",
+  "runtime": "local_python_venv",
+  "policy_version": "EC_POLICY_V2",
+  "processed_cases": 50,
+  "cases_with_verification_errors": 0,
+  "model_decision_statuses": {
+    "accepted": 50
+  },
+  "trace_file": "logging/trace.jsonl"
+}
