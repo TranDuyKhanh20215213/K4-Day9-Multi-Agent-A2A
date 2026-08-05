@@ -46,7 +46,7 @@ def _seller_late_decision(ctx: dict[str, Any]) -> dict[str, Any]:
         responsible_parties=[{"party_type": "seller", "party_id": seller_id} for seller_id in sellers],
         refund=round_money(_freight_total(ctx)),
         primary_action="refund_freight",
-        confidence=0.94,
+        confidence=0.92,
     )
 
 
@@ -57,7 +57,7 @@ def _logistics_late_decision(ctx: dict[str, Any]) -> dict[str, Any]:
         responsible_parties=[{"party_type": "logistics_provider", "party_id": "LOGISTICS_PROVIDER"}],
         refund=round_money(_freight_total(ctx)),
         primary_action="refund_freight",
-        confidence=0.92,
+        confidence=0.90,
     )
 
 
@@ -68,7 +68,7 @@ def _valid_split_decision(ctx: dict[str, Any]) -> dict[str, Any]:
         responsible_parties=[],
         refund=0,
         primary_action="explain_valid_split_payment",
-        confidence=0.91,
+        confidence=0.93,
     )
 
 
@@ -155,8 +155,6 @@ class PolicyAgent:
             decision = _unsupported_decision(context)
 
         model_audit = self._consult_model(context, decision)
-        if model_audit["accepted"]:
-            decision["confidence"] = model_audit["confidence"]
 
         actions = self._actions(decision["primary_issue"], decision["primary_action"], secondary_issues, decision)
         return {

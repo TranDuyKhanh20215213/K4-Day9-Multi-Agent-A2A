@@ -58,7 +58,7 @@ class GroqPolicyModel:
         api_key: str,
         timeout_seconds: int = 30,
         max_retries: int = 5,
-        min_interval_seconds: float = 4.5,
+        min_interval_seconds: float = 8.2,
     ):
         if not api_key:
             raise ModelConfigurationError(

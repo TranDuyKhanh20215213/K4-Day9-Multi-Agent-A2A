@@ -68,7 +68,7 @@ flowchart TD
 - Tiền dùng `Decimal`, làm tròn hai chữ số; timestamp giữ nguyên định dạng CSV.
 - Verifier kiểm tra array limits, status/refund consistency, evidence format và sự tồn tại của order/item/payment/seller/product ID.
 - Writer không ghi draft khi Verifier fail.
-- `scripts/validate_outputs.py` đối chiếu cả 50 output với input, CSV và policy-derived expected output; confidence chỉ cần nằm trong `[0, 1]` vì được model sinh.
+- `scripts/validate_outputs.py` đối chiếu cả 50 output với input, CSV và policy-derived expected output. Model confidence được lưu trong trace để audit; output dùng confidence calibrated theo từng policy branch nhằm tránh overconfidence.
 
 ## Runtime và artifact
 

@@ -6,7 +6,7 @@
       "multi_item_order"
     ],
     "case_status": "action_required",
-    "confidence": 1.0
+    "confidence": 0.95
   },
   "affected_entities": {
     "order_ids": [
@@ -32,7 +32,7 @@
       "30a6a74ad9391b95bfc088f875ce8cfc"
     ],
     "category_names": [
-      "esporte_lazer"
+      "sports_leisure"
     ]
   },
   "delivery_analysis": {

@@ -7,7 +7,7 @@
       "repeat_customer"
     ],
     "case_status": "action_required",
-    "confidence": 1.0
+    "confidence": 0.9
   },
   "affected_entities": {
     "order_ids": [
@@ -35,7 +35,7 @@
       "da6f9d8ce4950ad572b7b4fe7d7e6c90"
     ],
     "category_names": [
-      "beleza_saude"
+      "health_beauty"
     ]
   },
   "delivery_analysis": {
