@@ -155,8 +155,6 @@ class PolicyAgent:
             decision = _unsupported_decision(context)
 
         model_audit = self._consult_model(context, decision)
-        if model_audit["accepted"]:
-            decision["confidence"] = model_audit["confidence"]
 
         actions = self._actions(decision["primary_issue"], decision["primary_action"], secondary_issues, decision)
         return {
