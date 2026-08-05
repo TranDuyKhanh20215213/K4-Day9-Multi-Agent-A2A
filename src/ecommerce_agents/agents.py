@@ -90,10 +90,9 @@ class OrderProductAgent:
         categories: list[str] = []
         for product_id in product_ids:
             product = store.products_by_id.get(product_id, {})
-            source_category = product.get("product_category_name") or ""
-            if source_category:
-                translated_category = store.category_translation_by_name.get(source_category) or source_category
-                categories.append(translated_category)
+            category = product.get("product_category_name") or ""
+            if category:
+                categories.append(category)
 
         category_names = unique_preserve_order(categories)
         return {

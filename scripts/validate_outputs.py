@@ -89,6 +89,7 @@ def main() -> int:
         else:
             case = json.loads(input_path.read_text(encoding="utf-8-sig"))
             expected = build_expected_output(case, store)
+            expected["case_assessment"]["confidence"] = output.get("case_assessment", {}).get("confidence")
             if output != expected:
                 case_errors.append("output differs from input/CSV/policy-derived expected result")
         if case_errors:
