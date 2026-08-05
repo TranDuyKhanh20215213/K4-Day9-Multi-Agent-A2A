@@ -21,13 +21,13 @@
   },
   "framework": "custom in-process A2A message bus (Python 3.11)",
   "runtime": {
-    "python": "3.13.1",
-    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.13",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
     "llm_enabled": true,
-    "wall_clock_seconds": 1733.77,
+    "wall_clock_seconds": 245.93,
     "cases_processed": 50,
-    "llm_calls": 350,
-    "llm_failures": 0
+    "llm_calls": 1050,
+    "llm_failures": 350
   },
   "results": {
     "primary_issue_distribution": {
@@ -39,10 +39,10 @@
       "unavailable_order_paid": 6
     },
     "cases_with_verifier_violations": 0,
-    "cases_with_policy_drift": 38
+    "cases_with_policy_drift": 0
   },
   "config": {
-    "category_language": "en",
+    "category_language": "pt",
     "confidence_by_issue": {
       "canceled_order_paid": 0.95,
       "unavailable_order_paid": 0.95,
@@ -54,7 +54,7 @@
     "reconcile_tolerance_brl": 0.1
   },
   "artifacts": {
-    "trace": "logging\\trace.jsonl",
+    "trace": "logging/trace.jsonl",
     "output_dir": "output"
   }
 }
